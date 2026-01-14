@@ -1,0 +1,6 @@
+[submodule "BlogList"]
+	path = BlogList
+	url = https://github.com/Paul-Wisdom/full-stack-bloglist
+[submodule "full-stack-open-pokedex"]
+	path = full-stack-open-pokedex
+	url = https://github.com/Paul-Wisdom/full-stack-open-pokedex
